@@ -1,0 +1,15 @@
+body{
+    background-color: aliceblue;
+}
+.menuPage{
+
+background-color: black;
+
+height: 100px;
+width: 100px;
+flex-flow: unset;
+margin-top: 100px;
+}
+.nav{
+    margin-top: 0%;
+}
